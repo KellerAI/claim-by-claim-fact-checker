@@ -1,0 +1,20 @@
+{
+  "name": "kellerai-claim-by-claim-fact-checker",
+  "interface": {
+    "displayName": "KellerAI: Claim-by-Claim Fact-Checker"
+  },
+  "plugins": [
+    {
+      "name": "claim-by-claim-fact-checker",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
