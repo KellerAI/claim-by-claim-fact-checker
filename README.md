@@ -25,7 +25,7 @@ Install lines pin the release payload commit. It holds every file the plugin loa
 Hermes Agent:
 
 ```bash
-hermes plugins install KellerAI/claim-by-claim-fact-checker --ref <release-sha> --no-enable
+hermes plugins install KellerAI/claim-by-claim-fact-checker --ref 81da796b55b97bfa3c6ba1648b36caaab5bc4d26 --no-enable
 hermes plugins enable claim-by-claim-fact-checker
 ```
 
@@ -34,7 +34,7 @@ Portable packages stay disabled until you enable them, and enabling takes effect
 OpenAI Codex:
 
 ```bash
-codex plugin marketplace add KellerAI/claim-by-claim-fact-checker --ref <release-sha>
+codex plugin marketplace add KellerAI/claim-by-claim-fact-checker --ref 81da796b55b97bfa3c6ba1648b36caaab5bc4d26
 codex plugin add claim-by-claim-fact-checker@kellerai-claim-by-claim-fact-checker
 ```
 
