@@ -1,0 +1,20 @@
+{
+  "name": "claim-by-claim-fact-checker",
+  "version": "0.1.0",
+  "description": "Verify every factual and numeric claim in a draft against live primary sources before publication.",
+  "author": {
+    "name": "Keller AI, Inc."
+  },
+  "homepage": "https://github.com/KellerAI/claim-by-claim-fact-checker",
+  "repository": "https://github.com/KellerAI/claim-by-claim-fact-checker",
+  "privacyPolicyUrl": "https://kellerai.io/privacy",
+  "supportUrl": "https://kellerai.io/contact",
+  "license": "Apache-2.0",
+  "keywords": [
+    "fact-check",
+    "verification",
+    "citations",
+    "research",
+    "skills"
+  ]
+}

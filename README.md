@@ -16,7 +16,7 @@ Agent: Checked 2 claims: 0 verified, 0 soften, 1 cut, 1 pending
 
 Illustrative transcript, not a recorded run. A recorded demo replaces it before the first release.
 
-Checks every claim, figure and date in a draft against live primary sources and returns a dated source table with verified, soften or cut verdicts and replacement wording. Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: one `plugin.json` and 2 skills.
+Checks every claim, figure and date in a draft against live primary sources and returns a dated source table with verified, soften or cut verdicts and replacement wording. Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app. Claude uses `.claude-plugin/plugin.json` for the same two skills.
 
 ## Install
 
@@ -66,6 +66,12 @@ Tested on 2026-11-26 with Hermes Agent 0.22.0 and Codex 0.166.0: pinned install,
 - Reads only the text, links and files you give it.
 - Model calls are your host's own; the plugin adds none.
 - Skills only: no tools, hooks, MCP servers, scripts, compiled binaries, stored credentials or telemetry.
+
+## Privacy, Support, and Claude Directory
+
+This skills-only plugin complies with [Anthropic Software Directory Policy Section 1.E](https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy). It runs locally inside your assistant, makes zero network calls to KellerAI servers, and collects zero conversation or prompt data. Your assistant uses its own web access to check sources.
+
+[Support](https://kellerai.io/contact) | [Privacy Policy](https://kellerai.io/privacy)
 
 ## Honest limits
 
